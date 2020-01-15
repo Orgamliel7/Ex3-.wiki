@@ -1,11 +1,17 @@
 //
+This class represents the "prizes" that the robot is supposed to collect during the game.
+Our chosen robot is the famous soccer player Cristiano Ronaldo. Accordingly, the prizes are the goblet of Gold and a football.
+
+**note:** each prize have different score
+* Single-Sided edible direction, because it's directed graph.
 
 
 
 
 
+![fruit](https://www.aircraftinteriorsinternational.com/wp-content/uploads/2018/05/world-cup.jpg)
+![fruit](https://www.decathlon.co.uk/media/854/8541336/zoom_1697598.jpg)
 
 
 
-![fruit](https://images2.minutemediacdn.com/image/upload/c_fill,g_auto,h_1248,w_2220/f_auto,q_auto,w_1100/v1555155347/shape/mentalfloss/istock-529664572.jpg)
 
