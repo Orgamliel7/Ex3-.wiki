@@ -1,10 +1,10 @@
 This class represents the "robots" that  supposed to collect the prizes during the game.
 Our chosen robot is the famous soccer player Cristiano Ronaldo.
 
-**note:** each prize have different score
-* Single-Sided edible direction, because it's directed graph.
+**note:** We have 1-5 robots maximum, depends on the specific scenario.
+* There is a limited time for the robots to get as many points as possible in the game!
 
-
+We are positioning the robots wisely on the graph so that they are as close as possible for high-score prizes.
 
 
 ![ronaldo](https://i1.wp.com/sportytell.com/wp-content/uploads/2019/11/cristiano-ronaldo-bicycle-kick-goal.jpg?zoom=2.625&resize=364%2C187&ssl=1)
@@ -13,6 +13,3 @@ Our chosen robot is the famous soccer player Cristiano Ronaldo.
 
 
 
-
-
-![robot](https://www.robotshop.com/media/catalog/product/cache/image/900x900/9df78eab33525d08d6e5fb8d27136e95/a/l/alpha-1-pro-humanoid-robot.jpg)
