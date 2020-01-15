@@ -7,7 +7,7 @@ In out task, We implements the interface KML_Logger. It allows us to import the 
 
 if you want to know more information about it, please click the link below:
 
-[kml - wikipedia](Keyhole Markup Language)
+[kml - wikipedia](https://en.wikipedia.org/wiki/Keyhole_Markup_Language)
 
  
 
