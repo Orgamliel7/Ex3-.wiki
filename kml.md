@@ -9,14 +9,16 @@ if you want to know more information about it, please click the link below:
 
 [kml - wikipedia](https://en.wikipedia.org/wiki/Keyhole_Markup_Language)
 
+two important features are:
+
+1. TimeSpan
+To display polygons and image overlays that transition instantly from one to the next, you can specify the beginning and ending of a time period using the TimeSpan object.
+
+2. TimeStamp:
+TimeStamp is typically associated with a Point Placemark. Displaying the Placemark icon briefly at each position along a path has the effect of animating the Placemark. This technique is especially useful in creating KML displays of data imported from a GPS tracking device.
+
+
  
-
-
-
-
-
-
-
 
 
 
