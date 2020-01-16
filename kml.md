@@ -3,7 +3,7 @@
 KML uses a tag-based structure with nested elements and attributes.
 
 In out task, We implements the interface KML_Logger. It allows us to import the graph, the robots and the fruits to KML file.
-### All of our graphs are located in Ariel city, near to the university where we study. 
+### All of our graphs are located in Ariel city, near the university we study at. 
 
 if you want to know more information about it, please click the link below:
 
