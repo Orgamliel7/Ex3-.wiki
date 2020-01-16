@@ -5,6 +5,7 @@ This Object oriented programming project deals with developing logic for a game 
 The robots will be required to collect as much fruits as possible in a limited time.
 We have 23 different scenarios.
 
+
 ### Game rules:
 1. The robots earn points while collecting a prize.
 2. Each prize have different score.
