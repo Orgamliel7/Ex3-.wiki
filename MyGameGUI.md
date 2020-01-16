@@ -1,4 +1,4 @@
-Wev'e decided to use StdDraw for representing the game graphically.
+We've decided to use StdDraw for representing the game graphically.
 
 
 StdDrawclass provides a basic capability for:
