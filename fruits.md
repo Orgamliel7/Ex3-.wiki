@@ -1,4 +1,4 @@
-//
+
 This class represents the "prizes" that the robot is supposed to collect during the game.
 Our chosen robot is the famous soccer player Cristiano Ronaldo. Accordingly, the prizes are the goblet of Gold and a football.
 
