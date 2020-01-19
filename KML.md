@@ -2,7 +2,8 @@
 
 KML uses a tag-based structure with nested elements and attributes.
 
-What does KMZ stands for?
+* What does KMZ stands for?
+
 KMZ is a file extension for a placemark file used by Google Earth.
 KMZ stands for Keyhole Markup language Zipped. It is a compressed version of a KML (Keyhole Markup Language) file.
 Keyhole was the founding company of the Earth Viewer software that Google Earth was built upon.
