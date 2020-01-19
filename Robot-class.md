@@ -1,4 +1,4 @@
-This class represents the "robots" that  supposed to collect the prizes during the game.
+This class represents the "robots" that supposed to collect the prizes during the game.
 Our chosen robot is the famous soccer player Cristiano Ronaldo.
 
 **note:** We have 1-5 robots maximum, depends on the specific scenario.
@@ -9,7 +9,9 @@ Our chosen robot is the famous soccer player Cristiano Ronaldo.
 There are 3 constructors for Robot class:
 
 1. defalut constructor - public Robot() - initialize all fields to zero/null.
+
 2. public Robot(int id, node_data currNode, edge_data currEdge, int money, Point3D pos, double speed, graph gg)
+
 3. public Robot(int id, node_data currNode, edge_data currEdge, int money, Point3D pos, double speed) 
 
 	
